@@ -1,7 +1,7 @@
 const USERNAME = "ryanwithers06";
 
 // Repositories to leave out. The site's own repo is already written in index.html.
-const HIDDEN = ["ryanwithers.com", USERNAME];
+const HIDDEN = [`${USERNAME}.github.io`, USERNAME];
 
 function link(text, href) {
   const a = document.createElement("a");
